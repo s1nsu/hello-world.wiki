@@ -1,4 +1,4 @@
-## 제목
+## Hello World
 여기는 본문
 
 * 리스트 1
@@ -9,7 +9,7 @@
 ```
 public class HelloWorld {
 		public static void main(String[] args) {
-			System.out.println("Hi daeun");
+			System.out.println("Hello World");
 			System.out.println("Good Night");
 		}
 }
